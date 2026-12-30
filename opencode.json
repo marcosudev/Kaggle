@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/huihui_ai/qwen3-abliterated:8b",
+  "providers": {
+    "ollama": {
+      "settings": {
+        "baseURL": "https://ia.profiza.net/v1"
+      }
+    }
+  }
+}
